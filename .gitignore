@@ -1,0 +1,37 @@
+# ---- Gradle ----
+.gradle/
+build/
+# 保持 gradle wrapper（gradle/、gradlew、gradlew.bat）与版本目录 gradle/libs.versions.toml 提交
+
+# ---- 本地配置 ----
+local.properties
+keystore.properties
+
+# ---- Android Studio / IDEA ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.claude/
+
+# ---- Kotlin ----
+.kotlin/
+
+# ---- 编译产物 ----
+*.class
+*.apk
+*.aab
+*.aar
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- 日志与系统文件 ----
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---- 本地私有配置：真实 API Key（禁止提交）----
+app/src/main/assets/default_providers.txt
